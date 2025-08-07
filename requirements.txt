@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+transformers
+sentencepiece
+torch
+python-multipart
+protobuf

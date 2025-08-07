@@ -1,0 +1,16 @@
+# python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ide/editor folders
+.vscode/
+.idea/
+
+# environment files
+.env
+
+# macos files
+.DS_Store
